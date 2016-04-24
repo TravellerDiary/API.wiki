@@ -77,7 +77,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT/api/projects/:pid <a name="3"/>
+#PUT /api/projects/:pid <a name="3"/>
 ###更改一個行程
 #Parameter
 ```
