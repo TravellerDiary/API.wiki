@@ -91,6 +91,16 @@ status: 401
 }
 ```
 ##Responsive
+status: 200
+```
+{
+    id:(Number),
+    title:(String),
+    date:(String),,
+    content:(String),
+    url:(String)
+}
+```
 status: 400
 ```
 {
