@@ -1,6 +1,6 @@
 # API結構  日記資料
 
-## Base_url:   
+## Base_url: 10.32.21.86:3000/
 
 | Route One            | HTTP verbs       | Description      |  link |
 | -------------        |-------------     | ---------        | ------- |
