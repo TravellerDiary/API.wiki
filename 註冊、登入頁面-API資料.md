@@ -43,6 +43,7 @@ status: 401
 }
 ```
 #POST /api/register/  <a name="2"/>   
+新增一個旅遊者
 ##Parameter
 ```
 {
