@@ -4,30 +4,23 @@
 
 | Route One            | HTTP verbs       | Description                 |  link |
 | -------------        |-------------     | ---------                   | ------- |
-| /api/login/:id       | GET              | 傳回某人登入後的旅遊者資訊    |   [→](#1) |
+| /api/login/          | GET              | 傳回某人登入後的旅遊者id      |   [→](#1) |
 | /api/register/:id    | POST             | 新增一個旅遊者               |   [→](#2)    |
 
-#GET /api/login/:id  <a name="1"/>
-傳回某人登入後的旅遊者資訊
+#GET /api/login/  <a name="1"/>
+傳回某人登入後的旅遊者id
 ##Parameter
 ```
 {
- id:(Int)
+ uid : (String),
+ pwd : (String)
 }
 ```
 ##Responsive   
 status: 200
 ```
 {
-    uid:(Int),
-    username:(String),
-    birth: (date),
-    gender: (boolean),
-    title: (Int),
-    picture:{
-           pid:(Number),
-           url:(String)
-    }
+    id:(Int)
 }
 ```
 status: 400
