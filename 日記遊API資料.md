@@ -9,12 +9,12 @@
 | /api/diarys/:id      | PUT              | 修改一個日記      |   [→](#3)   |
 | /api/diarys/:id      | DELETE           | 刪除一個日記      |   [→](#4)   |
 
-#GET /api/diarys  <a name="1"/>
-取得所有日記
+#GET /api/:pid/diarys/<a name="1"/>
+取得某pid專案遊的所有日記
 ##Parameter
 ```
 {
- 
+  
 }
 ```
 ##Responsive   
