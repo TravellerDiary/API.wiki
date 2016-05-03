@@ -45,7 +45,7 @@ status: 401
     text:(String)
 }
 ```
-#POST /api/diarys  <a name="2"/>
+#POST /api/:pid/diarys  <a name="2"/>
 warning: ((因為是在新增日記封面　所以這邊的input data不會有content出現))    
 ##Parameter
 ```
@@ -79,7 +79,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT /api/diarys/:id  <a name="3"/>
+#PUT /api/:pid/diarys/:id  <a name="3"/>
 更新一個日記內容
 ##Parameter
 ```
@@ -113,7 +113,7 @@ status: 401
     text:(String)
 }
 ```
-#DELETE api/diarys/:id <a name="4"/>
+#DELETE api/:pid/diarys/:id <a name="4"/>
 刪除一個日記
 ##Parameter
 ```
