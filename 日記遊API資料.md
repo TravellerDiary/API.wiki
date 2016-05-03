@@ -2,12 +2,12 @@
 
 ## Base_url: 10.32.21.86:3000/
 
-| Route One            | HTTP verbs       | Description      |  link |
-| -------------        |-------------     | ---------        | ------- |
-| /api/diarys          | GET              | 取得所有的日記    |   [→](#1) |
-| /api/diarys          | POST             | 新增一個日記      |   [→](#2)    |
-| /api/diarys/:id      | PUT              | 修改一個日記      |   [→](#3)   |
-| /api/diarys/:id      | DELETE           | 刪除一個日記      |   [→](#4)   |
+| Route One              | HTTP verbs       | Description      |  link     |
+| -------------          |-------------     | ---------        | -------    |
+| /api/:pid/diarys       | GET              | 取得所有的日記    |   [→](#1) |
+| /api/:pid/diarys       | POST             | 新增一個日記      |   [→](#2)    |
+| /api/:pid/diarys/:id   | PUT              | 修改一個日記      |   [→](#3)   |
+| /api/:pid/diarys/:id   | DELETE           | 刪除一個日記      |   [→](#4)   |
 
 #GET /api/:pid/diarys/<a name="1"/>
 取得某pid專案遊的所有日記
