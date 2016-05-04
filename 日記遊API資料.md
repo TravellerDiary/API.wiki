@@ -9,7 +9,7 @@
 | /api/:pid/diarys/:did   | PUT              | 修改一個日記      |   [→](#3)   |
 | /api/:pid/diarys/:did   | DELETE           | 刪除一個日記      |   [→](#4)   |
 
-#GET /api/:pid/diarys/<a name="1"/>
+#GET /api/diarys/:pid <a name="1"/>
 取得某pid專案遊的所有日記
 ##Parameter
 ```
@@ -52,7 +52,7 @@ status: 401
     text:(String)
 }
 ```
-#POST /api/:pid/diarys  <a name="2"/>
+#POST /api/diarys/:pid  <a name="2"/>
 warning: ((因為是在新增日記封面　所以這邊的input data不會有content出現))    
 ##Parameter
 ```
@@ -86,7 +86,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT /api/:pid/diarys/:did  <a name="3"/>
+#PUT /api/diarys/:did  <a name="3"/>
 更新一個日記內容
 ##Parameter
 ```
@@ -119,7 +119,7 @@ status: 401
     text:(String)
 }
 ```
-#DELETE api/:pid/diarys/:did<a name="4"/>
+#DELETE api/diarys/:did <a name="4"/>
 刪除一個日記
 ##Parameter
 ```
