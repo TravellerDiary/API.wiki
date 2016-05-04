@@ -90,6 +90,7 @@ status: 401
     date:(String),
     content:(String),     //內容的照片的url包在該content裡
     picture:(String),    //封面照片
+    isLock:(Boolean)
 }
 ```
 ##Responsive
@@ -99,7 +100,8 @@ status: 200
     title:(String),
     date:(String),,
     content:(String),
-    picture:(String)
+    picture:(String),
+    isLock:(Boolean)
 }
 ```
 status: 400
