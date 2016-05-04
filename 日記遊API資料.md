@@ -25,13 +25,8 @@ status: 200
     title:(String),
     date:(String),
     content:(String),
-    picture:[
-       {
-           pid:(Number),
-           url:(String)
-       },{...}
-   ],
-   tag:[
+    picture:(String),
+    tag:[
       {
          description:(String),
          money:(Number)
@@ -59,7 +54,7 @@ warning: ((因為是在新增日記封面　所以這邊的input data不會有co
 {
     title:(String),
     date:(String),
-    url:(String),    //新增日記封面照所需要的照片url
+    picture:(String),    //新增日記封面照所需要的照片url
     isLock:Boolean
 }
 ```
@@ -70,7 +65,7 @@ status: 200
     did:(Number),
     title:(String),
     date:(String),
-    url:(String), 
+    picture:(String), 
     islock:(Boolean)  //是否要鎖住
 }
 ```
@@ -94,7 +89,7 @@ status: 401
     title:(String), //id已經包在url 不必包在該資料裡面
     date:(String),
     content:(String),     //內容的照片的url包在該content裡
-    url:(String),    //封面照片
+    picture:(String),    //封面照片
 }
 ```
 ##Responsive
@@ -104,7 +99,7 @@ status: 200
     title:(String),
     date:(String),,
     content:(String),
-    url:(String)
+    picture:(String)
 }
 ```
 status: 400
