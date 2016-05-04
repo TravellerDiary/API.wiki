@@ -84,17 +84,18 @@ status: 401
 {
     title:(String)
     startDate:(String),
-    endDate:(String)
+    endDate:(String),
+    picture: (String)
 }
 ```
 #Responsive
 status: 200 -  已確認
 ```
 {
-    pid:(Number),   //將資料庫建立出來的ID 回傳給前端
     title:(String),
     startDate(String),
-    endDate:(String)
+    endDate:(String),
+    picture:(String)
 }
 ```
 status: 400 
@@ -114,7 +115,7 @@ status: 401
 #Parameter
 ```
 {
-   pid:(Number)
+
 }
 ```
 #Responsive
