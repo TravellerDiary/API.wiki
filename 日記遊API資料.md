@@ -4,10 +4,10 @@
 
 | Route One              | HTTP verbs       | Description      |  link     |
 | -------------          |-------------     | ---------        | -------    |
-| /api/:pid/diarys        | GET              | 取得所有的日記    |   [→](#1) |
-| /api/:pid/diarys        | POST             | 新增一個日記      |   [→](#2)    |
-| /api/:pid/diarys/:did   | PUT              | 修改一個日記      |   [→](#3)   |
-| /api/:pid/diarys/:did   | DELETE           | 刪除一個日記      |   [→](#4)   |
+| /api/diarys/:pid        | GET              | 取得所有的日記    |   [→](#1) |
+| /api/diarys/:pid        | POST             | 新增一個日記      |   [→](#2)    |
+| /api/diarys/:did   | PUT              | 修改一個日記      |   [→](#3)   |
+| /api/diarys/:did   | DELETE           | 刪除一個日記      |   [→](#4)   |
 
 #GET /api/diarys/:pid <a name="1"/>
 取得某pid專案遊的所有日記
