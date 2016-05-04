@@ -4,10 +4,10 @@
 
 | Route One              | HTTP verbs       | Description      |  link     |
 | -------------          |-------------     | ---------        | -------    |
-| /api/:pid/diarys       | GET              | 取得所有的日記    |   [→](#1) |
-| /api/:pid/diarys       | POST             | 新增一個日記      |   [→](#2)    |
-| /api/:pid/diarys/:id   | PUT              | 修改一個日記      |   [→](#3)   |
-| /api/:pid/diarys/:id   | DELETE           | 刪除一個日記      |   [→](#4)   |
+| /api/:pid/diarys        | GET              | 取得所有的日記    |   [→](#1) |
+| /api/:pid/diarys        | POST             | 新增一個日記      |   [→](#2)    |
+| /api/:pid/diarys/:did   | PUT              | 修改一個日記      |   [→](#3)   |
+| /api/:pid/diarys/:did   | DELETE           | 刪除一個日記      |   [→](#4)   |
 
 #GET /api/:pid/diarys/<a name="1"/>
 取得某pid專案遊的所有日記
@@ -21,7 +21,7 @@
 status: 200
 ```
 {
-    id:(Number),
+    did:(Number),
     title:(String),
     date:(String),
     content:(String),
@@ -30,7 +30,14 @@ status: 200
            pid:(Number),
            url:(String)
        },{...}
-   ]
+   ],
+   tag:[
+      {
+         description:(String),
+         money:(Number)
+      }
+   ],
+   isLock:(Boolean)
 }
 ```
 status: 400
@@ -60,7 +67,7 @@ warning: ((因為是在新增日記封面　所以這邊的input data不會有co
 status: 200
 ```
 {
-    id:(Number),
+    did:(Number),
     title:(String),
     date:(String),
     url:(String), 
@@ -79,7 +86,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT /api/:pid/diarys/:id  <a name="3"/>
+#PUT /api/:pid/diarys/:did  <a name="3"/>
 更新一個日記內容
 ##Parameter
 ```
@@ -94,7 +101,6 @@ status: 401
 status: 200
 ```
 {
-    id:(Number),
     title:(String),
     date:(String),,
     content:(String),
@@ -113,12 +119,12 @@ status: 401
     text:(String)
 }
 ```
-#DELETE api/:pid/diarys/:id <a name="4"/>
+#DELETE api/:pid/diarys/:did<a name="4"/>
 刪除一個日記
 ##Parameter
 ```
 {
-    id:(Number)
+
 }
 ```
 ##Responsive
