@@ -6,6 +6,12 @@
 | -------------        |-------------     | ---------                   | ------- |
 | /api/login/          | GET              | 傳回某人登入後的旅遊者id      |   [→](#1) |
 | /api/register/:id    | POST             | 新增一個旅遊者               |   [→](#2)    |
+//以下為修正過後的
+| Route One            | HTTP verbs       | Description                 |  link |
+| -------------        |-------------     | ---------                   | ------- |
+| /api/user            | GET              | 取得使用者列表的相關資訊      |     |
+| /api/user/           | POST             | 新增一個旅遊者(註冊頁面)      |     |
+| /api/user/:uid       | PUT              | 更新某個使用者資訊            |     |
 
 #GET /api/login/  <a name="1"/>
 傳回某人登入後的旅遊者id
@@ -20,7 +26,7 @@
 status: 200
 ```
 {
-    id:(Int)
+   id:(Int)
 }
 ```
 status: 400
