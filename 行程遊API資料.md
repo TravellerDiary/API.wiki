@@ -2,15 +2,15 @@
 
 ## Base_url: 10.32.21.86:3000/
 
-| Route One            | HTTP verbs       | Description      |  link |
-| -------------        |-------------     | ---------        | ------- |
-| /api/projects        | GET              | 取得所有的行程遊  |  [→](#1) |
-| /api/projects        | POST             | 新增一個行程遊    |   [→](#2)    |
-| /api/projects/:id    | PUT              | 修改一個行程遊      |  [→](#3)   |
-| /api/projects/:id    | DELETE           | 刪除一個行程遊      |  [→](#4)   |
+| Route One                  | HTTP verbs       | Description      |  link |
+| -------------              |-------------     | ---------        | ------- |
+| /api/:uid/projects         | GET              | 取得某使用者所有的行程遊  |  [→](#1) |
+| /api/:uid/projects         | POST             | 新增一個行程遊    |   [→](#2)    |
+| /api/:uid/projects/:pid    | PUT              | 修改一個行程遊      |  [→](#3)   |
+| /api/:uid/projects/:pid    | DELETE           | 刪除一個行程遊      |  [→](#4)   |
 
-# GET /api/projects  <a name="1"/>
-### 取得全部的行程遊
+# GET /api/:uid/projects  <a name="1"/>
+### 取得某使用者的全部行程遊
 
 ##Parameter
 ```
@@ -45,7 +45,7 @@ status: 401 - 拒絕存取
     text:(String)
 }
 ```  
-#POST /api/projects  <a name="2"/>
+#POST /api/:uid/projects  <a name="2"/>
 ###新增一個行程
 #Parameter
 ```
@@ -77,7 +77,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT /api/projects/:pid <a name="3"/>
+#PUT /api/:uid/projects/:pid <a name="3"/>
 ###更改一個行程
 #Parameter
 ```
@@ -110,7 +110,7 @@ status: 401
     text:(String)
 }
 ```
-#DELETE /api/projects/:pid  <a name="4"/>
+#DELETE /api/:uid/projects/:pid  <a name="4"/>
 ###刪除一個行程
 #Parameter
 ```
