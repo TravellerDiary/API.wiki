@@ -4,10 +4,10 @@
 
 | Route One            | HTTP verbs       | Description                             |  link |
 | -------------        |-------------     | ---------                               | ------- |
-| /api/                | GET   |傳回6個這季節熱門的旅遊行程ID、Title及行程開頭圖片URL   |   [→](#1) |
+| /api/hotTourist      | GET              |傳回6個這季節熱門的旅遊行程ID、Title及行程開頭圖片URL   |   [→](#1) |
 
 
-#GET /api/  <a name="1"/>
+#GET /api/hotTourist   <a name="1"/>
 傳回6個這季節熱門的旅遊行程ID、Title及行程開頭圖片URL
 ##Parameter
 ```
@@ -19,25 +19,25 @@
 status: 200
 ```
 {[{
-    id:(Number),
+    pid:(Number),      //projectID
     title:(String),
     picture:{
            url:(String)
     },
    {
-    id:(Number),
+    pid:(Number),
     title:(String),
     picture:{
            url:(String)
     },
    {
-    id:(Number),
+    pid:(Number),
     title:(String),
     picture:{
            url:(String)
     },
    {
-    id:(Number),
+    pid:(Number),
     title:(String),
     picture:{
            url:(String)
