@@ -6,9 +6,11 @@
 | -------------          |-------------     | ---------        | -------    |
 | /api/diarys/:pid        | GET             | 取得某行程遊中的所有的日記    |   [→](#1) |
 | /api/diarys/:pid        | POST            | 再某專案遊新增一個日記      |   [→](#2)    |
-| /api/:pid/diarys/:did       | PUT              | 修改一個日記      |   [→](#3)   |
-| /api/:pid/diarys/:did       | DELETE           | 刪除一個日記      |   [→](#4)   |
-
+| /api/:pid/diarys/:did     | PUT              | 修改一個日記      |   [→](#3)   |
+| /api/:pid/diarys/:did     | DELETE           | 刪除一個日記      |   [→](#4)   |
+| /api/:did/picture/        | GET             | 取得某日記的所有照片    | 尚未實作 |
+| /api/:did/picture/        | POST            | 新增某日記的所有照片    |  尚未實作 |
+| /api/:did/picture/:cid    | DELETE          | 刪除某日記的某照片    |  尚未實作  |
 #GET /api/diarys/:pid   <a name="1"/>
 取得某pid專案遊的所有日記
 ##Parameter
