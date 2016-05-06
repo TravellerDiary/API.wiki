@@ -4,12 +4,12 @@
 
 | Route One              | HTTP verbs       | Description      |  link     |
 | -------------          |-------------     | ---------        | -------    |
-| /api/diarys/:pid        | GET              | 取得所有的日記    |   [→](#1) |
-| /api/diarys/:pid        | POST             | 新增一個日記      |   [→](#2)    |
-| /api/diarys/:did   | PUT              | 修改一個日記      |   [→](#3)   |
-| /api/diarys/:did   | DELETE           | 刪除一個日記      |   [→](#4)   |
+| /api/diarys/:pid        | GET             | 取得某行程遊中的所有的日記    |   [→](#1) |
+| /api/diarys/:pid        | POST            | 再某專案遊新增一個日記      |   [→](#2)    |
+| /api/:pid/diarys/:did       | PUT              | 修改一個日記      |   [→](#3)   |
+| /api/:pid/diarys/:did       | DELETE           | 刪除一個日記      |   [→](#4)   |
 
-#GET /api/diarys/:pid <a name="1"/>
+#GET /api/diarys/:pid   <a name="1"/>
 取得某pid專案遊的所有日記
 ##Parameter
 ```
@@ -81,7 +81,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT /api/diarys/:did  <a name="3"/>
+#PUT /api/:pid/diarys/:did  <a name="3"/>
 更新一個日記內容
 ##Parameter
 ```
@@ -116,7 +116,7 @@ status: 401
     text:(String)
 }
 ```
-#DELETE api/diarys/:did <a name="4"/>
+#DELETE /api/:pid/diarys/:did  <a name="4"/>
 刪除一個日記
 ##Parameter
 ```
