@@ -22,7 +22,7 @@
 ##Responsive   
 status: 200
 ```
-{
+{[{
     did:(Number),
     title:(String),
     date:(String),
@@ -35,6 +35,7 @@ status: 200
       }
    ],
    isLock:(Boolean)
+}],[{.....}]
 }
 ```
 status: 400
