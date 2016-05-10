@@ -27,7 +27,20 @@ status : 202
            pid: (Number),
            title:(String),
            startDate:(String),
-           endDate:(String)
+           endDate:(String),
+           picture:(String),
+           diarys:[{
+               did:(Number),
+               title:(String),
+               date:(String),
+               content:(String),
+               picture:(String),
+               tag:[{
+                       description:(String),
+                       money:(Number)
+               }],
+               isLock:(Boolean)
+           }],[{.....}]
       },
       { ... }
    ]
@@ -62,7 +75,8 @@ status: 201 -  已建立
     pid:(Number),   //將資料庫建立出來的ID 回傳給前端
     title:(String),
     startDate(String),
-    endDate:(String)
+    endDate:(String),
+    picture:(String)
 }
 ```
 status: 400 
@@ -78,7 +92,7 @@ status: 401
 }
 ```
 #PUT /api/:uid/projects/:pid <a name="3"/>
-###更改一個行程
+###修改一個行程
 #Parameter
 ```
 {
