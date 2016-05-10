@@ -25,7 +25,7 @@ status: 200
     title: (String),
     pos:(String)
     url:(String)
-    }
+    
 }
 ```
 status: 400
@@ -59,7 +59,35 @@ status: 200
     title: (String),
     pos:(String)
     url:(String)
-    }
+    
+}
+```
+status: 400
+```
+{
+    text:(String)
+}
+```
+status: 401
+```
+{
+    text:(String)
+}
+```
+#DELETE /api/:did/photo/:cid  <a name="1"/> 
+delete some photo in diary
+##Parameter
+```
+{
+    id:cid(int)
+    url:(String)
+}
+```
+##Responsive   
+status: 200
+```
+{
+    text:(String) 
 }
 ```
 status: 400
