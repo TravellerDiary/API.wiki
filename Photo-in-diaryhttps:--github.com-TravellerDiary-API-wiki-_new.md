@@ -4,11 +4,11 @@
 
 | Route One            | HTTP verbs       | Description           |  link |
 | -------------        |-------------     | ---------             | ------- |
-| /api/:did/photo/     | GET              | get the user's photo in this diary    |   
+| /api/:did/phot/:cid   | GET              | get the user's photo in this diary    |   
 | /api/:did/photo/     | POST             | upload new photo in this diary         | 
 | /api/:did/picture/:cid| DELETE           | delete some photo  in diary      |   
 
-#GET /api/:did/photo/  <a name="1"/>
+#GET /api/:did/photo/:cid  <a name="1"/>
 get the user photo in this diary
 ##Parameter
 ```
