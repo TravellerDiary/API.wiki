@@ -8,12 +8,12 @@
 | /api/:did/photo/     | POST             | upload new photo in this diary         | 
 | /api/:did/picture/:cid| DELETE           | delete some photo  in diary      |   
 
-#GET /api/:did/photo/:cid  <a name="1"/>
+#GET /api/:did/photo/  <a name="1"/>
 get the user photo in this diary
 ##Parameter
 ```
 {
- did : (Int)
+
 }
 ```
 ##Responsive   
@@ -21,7 +21,6 @@ status: 200
 ```
 {
     cid:(Int),
-    did:(int),
     title: (String),
     pos:(String)
     url:(String)
@@ -79,8 +78,6 @@ delete some photo in diary
 ##Parameter
 ```
 {
-    id:cid(int)
-    url:(String)
 }
 ```
 ##Responsive   
