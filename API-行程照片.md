@@ -2,8 +2,8 @@
 
 ## Base_url: 10.32.21.86:3000/
 
-| Route One                  | HTTP verbs       | Description      |  link |
-| -------------              |-------------     | ---------        | ------- |
+| Route One                  | HTTP verbs       | Description     
+| -------------              |-------------     | ---------        
 | /api/projects/:pid/photos/:phid  | GET              | 取得所有行程照片  |  
 | /api/projects/:pid/photos            | POST             | 新增一個行程遊照片    |  
 | /api/:uid/projects/:pid/photos/:phid    | GET              | 取得某用戶的行程照片   |
