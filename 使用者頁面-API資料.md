@@ -27,7 +27,7 @@ status: 200
      email:String,
      birth:Date,
      gender:String,
-     title:String,
+     level:String,
      country:String,
      headPic:String
 
@@ -57,7 +57,6 @@ status: 401
     email:String,
     birth:Date,
     gender:String,
-    title:String,
     country:String,
 }
 ```
@@ -72,7 +71,7 @@ status: 200
      email:String,
      birth:Date,
      gender:String,
-     title:String,
+     level:String,
      country:String,
      headPic:String
 
@@ -100,7 +99,7 @@ status: 401
     e-mail:(String),
     birth: (Date),
     gender: (String),
-    title: (String),
+    level: (String),
     country: (String),
     headPic: (String)
 }
@@ -116,7 +115,7 @@ status: 200
     e-mail:(String),
     birth: (Date),
     gender: (String),
-    title: (String),
+    level: (String),
     country: (String),
     headPic:String
 }
