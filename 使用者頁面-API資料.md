@@ -7,7 +7,7 @@
 | /api/user/:uid        | GET              | 傳回某個旅遊者的資訊    |   [→](#1) |
 | /api/user/            | POST             | 新增一位使用者         |         |
 | /api/user/:uid        | PATCH            | 更新旅遊者資訊         |   [→](#2)    |
-| /api/user/:uid        | DELETE           | 刪除這個旅遊者         |   [→](#3)   |
+| /api/user/:uid        | DELETE           | 刪除這個旅遊者(無法使用)         |   [→](#3)   |
 
 #GET /api/user/:uid  <a name="1"/>
 傳回某個旅遊者的資訊
