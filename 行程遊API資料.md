@@ -29,18 +29,7 @@ status : 202
            startDate:(String),
            endDate:(String),
            picture:(String),
-           diarys:[{
-               did:(Number),
-               title:(String),
-               date:(String),
-               content:(String),
-               picture:(String),
-               tag:[{
-                       description:(String),
-                       money:(Number)
-               }],
-               isLock:(Boolean)
-           }],[{.....}]
+         
       },
       { ... }
    ]
