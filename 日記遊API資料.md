@@ -69,7 +69,13 @@ status: 200
     title:(String),
     date:(String),
     picture:(String), 
-    islock:(Boolean)  //是否要鎖住
+    islock:(Boolean),  //是否要鎖住
+    tag:[
+      {
+         description:(String),
+         money:(Number)
+      },{}
+    ]   
 }
 ```
 status: 400
