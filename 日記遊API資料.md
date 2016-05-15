@@ -4,14 +4,14 @@
 
 | Route One              | HTTP verbs       | Description      |  link     |
 | -------------          |-------------     | ---------        | -------    |
-| /api/diarys/:pid        | GET             | 取得某行程遊中的所有的日記    |   [→](#1) |
-| /api/:pid/diarys/        | POST            | 再某專案遊新增一個日記      |   [→](#2)    |
-| /api/:pid/diarys/:did     | PUT              | 修改一個日記      |   [→](#3)   |
-| /api/:pid/diarys/:did     | DELETE           | 刪除一個日記      |   [→](#4)   |
+| /api/:uid/:pid/diarys/        | GET             | 取得某行程遊中的所有的日記    |   [→](#1) |
+| /api/:uid/:pid/diarys/        | POST            | 再某專案遊新增一個日記      |   [→](#2)    |
+| /api/:uid/:pid/diarys/:did     | PUT              | 修改一個日記      |   [→](#3)   |
+| /api/:uid/:pid/diarys/:did     | DELETE           | 刪除一個日記      |   [→](#4)   |
 | /api/:did/picture/        | GET             | 取得某日記的所有照片    | 尚未實作 |
 | /api/:did/picture/        | POST            | 新增某日記的所有照片    |  尚未實作 |
 | /api/:did/picture/:cid    | DELETE          | 刪除某日記的某照片    |  尚未實作  |
-#GET /api/diarys/:pid   <a name="1"/>
+#GET /api/:uid/:pid/diarys/   <a name="1"/>
 取得某pid專案遊的所有日記
 ##Parameter
 ```
@@ -50,7 +50,7 @@ status: 401
     text:(String)
 }
 ```
-#POST /api/diarys/:pid  <a name="2"/>
+#POST /api/:uid/:pid/diarys/  <a name="2"/>
 warning: ((因為是在新增日記封面　所以這邊的input data不會有content出現))    
 ##Parameter
 ```
@@ -84,7 +84,7 @@ status: 401
     text:(String)
 }
 ```
-#PUT /api/:pid/diarys/:did  <a name="3"/>
+#PUT /api/:uid/:pid/diarys/:did  <a name="3"/>
 更新一個日記內容
 ##Parameter
 ```
@@ -119,7 +119,7 @@ status: 401
     text:(String)
 }
 ```
-#DELETE /api/:pid/diarys/:did  <a name="4"/>
+#DELETE /api/:uid/:pid/diarys/:did  <a name="4"/>
 刪除一個日記
 ##Parameter
 ```
