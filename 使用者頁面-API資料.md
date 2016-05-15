@@ -108,7 +108,6 @@ status: 401
 status: 200
 ```
 {
-    id:(String),
     username:(String),
     uid:(Number),
     pwd:(String),
