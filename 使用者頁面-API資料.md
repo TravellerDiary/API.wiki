@@ -52,6 +52,7 @@ status: 401
 ```
 {
     username:String,
+    uid:String,
     pwd:String,
     email:String,
     birth:Date,
@@ -64,7 +65,8 @@ status: 401
 status: 200
 ```
 {
-     uid:String,
+     id:String,  //編號
+     uid:String,  //帳號
      username:String,
      pwd:String,
      email:String,
@@ -107,8 +109,10 @@ status: 401
 status: 200
 ```
 {
-    uid:(Number),
+    id:(String),
     username:(String),
+    uid:(Number),
+    pwd:(String),
     e-mail:(String),
     birth: (Date),
     gender: (String),
