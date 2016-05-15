@@ -46,7 +46,7 @@ status: 401
 }
 ```
 
-#GET /api/user/  <a name="1"/>
+#POST/api/user/  <a name="1"/>
 新增一位旅遊者的資訊
 ##Parameter
 ```
