@@ -112,7 +112,7 @@ status: 200
     username:(String),
     uid:(Number),
     pwd:(String),
-    e-mail:(String),
+    email:(String),
     birth: (Date),
     gender: (String),
     level: (String),
