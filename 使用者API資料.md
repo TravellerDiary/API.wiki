@@ -4,11 +4,37 @@
 
 | Route One             | HTTP verbs       | Description           |  link |
 | -------------         |-------------     | ---------             | ------- |
+| /api/user/            | GET              | 傳回回所有旅遊者的資訊    |   [→](#1) |
 | /api/user/:uid        | GET              | 傳回某個旅遊者的資訊    |   [→](#1) |
 | /api/user/            | POST             | 新增一位使用者         |         |
 | /api/user/:uid        | PATCH            | 更新旅遊者資訊         |   [→](#2)    |
 | /api/user/:uid        | DELETE           | 刪除這個旅遊者(無法使用)         |   [→](#3)   |
 
+
+
+#GET /api/user/   <a name="1"/>
+傳回某個旅遊者的資訊
+##Parameter
+```
+{
+
+}
+```
+##Responsive   
+status: 200
+```
+{
+     username:String,
+     uid:String,
+     pwd:String,
+     email:String,
+     birth:Date,
+     gender:String,
+     level:String,
+     country:String,
+     headPic:String
+
+},{}...
 #GET /api/user/:uid  <a name="1"/>
 傳回某個旅遊者的資訊
 ##Parameter
