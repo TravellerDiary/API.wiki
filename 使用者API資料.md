@@ -13,7 +13,7 @@
 
 
 #GET /api/user/   <a name="1"/>
-傳回某個旅遊者的資訊
+傳回所有旅遊者的資訊
 ##Parameter
 ```
 {
@@ -35,6 +35,8 @@ status: 200
      headPic:String
 
 },{}...
+```
+
 #GET /api/user/:uid  <a name="1"/>
 傳回某個旅遊者的資訊
 ##Parameter
