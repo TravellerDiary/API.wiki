@@ -7,9 +7,9 @@
 | /api/:did/photos/   | GET              | 取得所有日記照片    |   
 | /api/:did/photos/     | POST             | 新增日記照片         | 
 | /api/:did/photos/:cid| DELETE           |刪除日記照片 |   
-|/api/:uid/:did/photo/:cid|GET           |取得某用戶日記照片|
+|/api/:uid/:pid/:did/photo/|GET           |取得某用戶日記照片|
 
-#GET /api/:did/photos/:cid  <a name="1"/>
+#GET /api/:did/photos/ <a name="1"/>
 取得所有日記照片
 ##Parameter
 ```
@@ -100,7 +100,7 @@ status: 401
     text:(String)
 }
 ``` 
-# GET /api/:uid/:did/photo/:cid <a name="1"/>
+# GET /api/:uid/:pid/:did/photo/ <a name="1"/>
 取得某用戶日記照片
 ##Parameter
 ```
