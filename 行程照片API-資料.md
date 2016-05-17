@@ -9,8 +9,8 @@
 | /api/:uid/projects/:pid/photos/:phid    | GET              | 取得某用戶的行程照片   |
 | /api/:uid/projects/:pid/photos/:phid    | DELETE           | 刪除一個行程遊照片| 
 
-# GET /api/:uid/projects/:phid   <a name="1"/>
-### 取得所有行程照片
+# GET /api/projects/:pid/photos/:phid    <a name="1"/>
+### 取得某行程的某照片
 
 ##Parameter
 ```
