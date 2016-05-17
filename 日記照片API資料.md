@@ -4,7 +4,7 @@
 
 | Route One            | HTTP verbs       | Description           | 
 |--------------------|-------------------|------------------
-| /api/:did/photos/:cid   | GET              | 取得所有日記照片    |   
+| /api/:did/photos/   | GET              | 取得所有日記照片    |   
 | /api/:did/photos/     | POST             | 新增日記照片         | 
 | /api/:did/photos/:cid| DELETE           |刪除日記照片 |   
 |/api/:uid/:did/photo/:cid|GET           |取得某用戶日記照片|
