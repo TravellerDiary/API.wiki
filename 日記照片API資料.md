@@ -5,9 +5,9 @@
 | Route One            | HTTP verbs       | Description           | 
 |--------------------|-------------------|------------------
 | /api/:did/photos/   | GET              | 取得所有日記照片    |   
-| /api/:did/photos/     | POST             | 新增日記照片         | 
+| /api/:uid/:did/photos/     | POST             | 新增某用戶日記照片         | 
 | /api/:did/photos/:cid| DELETE           |刪除日記照片 |   
-|/api/:uid/:pid/:did/photo/|GET           |取得某用戶日記照片|
+|/api/:uid/:pid/:did/photos/|GET           |取得某用戶日記照片|
 
 #GET /api/:did/photos/ <a name="1"/>
 取得所有日記照片
@@ -40,7 +40,7 @@ status: 401
     text:(String)
 }
 ```
-#POST /api/:did/photos/  <a name="1"/>
+#POST /api/:uid/:did/photos/  <a name="1"/>
 upload new photo in this diary 
 ##Parameter
 ```
@@ -74,7 +74,7 @@ status: 401
     text:(String)
 }
 ```
-#DELETE /api/:did/photos/:cid  <a name="1"/> 
+#DELETE /api/:uid/:did/photos/:cid  <a name="1"/> 
 delete some photo in diary
 ##Parameter
 ```
@@ -100,7 +100,7 @@ status: 401
     text:(String)
 }
 ``` 
-# GET /api/:uid/:pid/:did/photo/ <a name="1"/>
+# GET /api/:uid/:pid/:did/photos/ <a name="1"/>
 取得某用戶日記照片
 ##Parameter
 ```
